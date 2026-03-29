@@ -1,0 +1,6 @@
+{
+    "package": "always_on_top",
+    "name": "Always On Top",
+    "mod": 1711234567,
+    "conflicts": ["1760080335", "1045980020"]
+}
